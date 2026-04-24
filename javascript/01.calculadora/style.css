@@ -7,13 +7,13 @@ body {
   justify-content: center;
   align-items: center;
   height: 100vh;
-  background-color: #000;
+  background-color: #000000;
 }
 .pantalla{
     color: white;
     text-align: right;
     margin-bottom: 10px;
-    font-size: 30px;
+    font-size: 50px;
     padding: 10px;
 }
 .botones{
@@ -27,8 +27,19 @@ button{
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 50px;
-    height: 50px;
+    width: 70px;
+    height: 70px;
     border-radius: 50%;
     cursor: pointer;
+    background-color: #333333;
+    color: #ffffff;
+    font-size: 25px;
+}
+
+.sup-gray{
+    background-color:#a5a5a5
+}
+
+.right-orange{
+    background-color: #ff9f0a;
 }
